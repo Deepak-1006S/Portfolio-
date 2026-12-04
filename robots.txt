@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://deepak-portfolio-06.vercel.app/sitemap.xml
